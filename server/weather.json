@@ -1,0 +1,15 @@
+{
+    "mcpServers": {
+  "weather": {
+    "command": "/Users/varnittyagi/.local/bin/uv",
+    "args": [
+      "run",
+      "--directory",
+      "/Users/varnittyagi/Documents/interview prep/mcp project/mcp-project-learning",
+      "mcp",
+      "run",
+      "server/weather.py"
+    ]
+  }
+}
+}

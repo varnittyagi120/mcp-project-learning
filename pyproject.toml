@@ -1,0 +1,22 @@
+[project]
+name = "mcp-project-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "varnittyagi120", email = "varnittyagi1204@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]<2",
+    "httpx",
+    "mcp-use>=1.7.1",
+    "langchain-groq>=1.2.1",
+]
+
+[project.scripts]
+mcp-project-learning = "mcp_project_learning:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
